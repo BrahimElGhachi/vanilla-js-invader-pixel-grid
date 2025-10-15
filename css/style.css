@@ -1,0 +1,32 @@
+
+#invader{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr); 
+    grid-template-rows: repeat(8, 1fr);   
+    gap: 0px; 
+    background-color: #f0f0f0;
+    width: 400px;  
+    height: 400px;
+    margin : 0 auto;
+    border: 1px solid #808E9B;
+    
+}
+
+body {
+    height : 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    background-color: #6459CD;
+}
+
+.pixel{
+
+    background-color: #D2DAE2;
+    outline: 5px solid #808E9B;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    ;
+}
+
