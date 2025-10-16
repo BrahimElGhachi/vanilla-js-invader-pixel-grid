@@ -2,11 +2,12 @@
 #invader{
     display: grid;
     grid-template-columns: repeat(8, 1fr); 
-    grid-template-rows: repeat(8, 1fr);   
-    gap: 0px; 
+    grid-template-rows: repeat(8, 1fr);  
+    gap: 0.5rem; 
     background-color: #f0f0f0;
     width: 400px;  
     height: 400px;
+
     margin : 0 auto;
     border: 1px solid #808E9B;
     
@@ -14,11 +15,11 @@
 
 body {
     height : 100vh;
-    display: flex;
-    justify-content: center; 
-    align-items: center; 
     background-color: #6459CD;
+    margin: 0;
 }
+    
+
 
 .pixel{
 
@@ -30,3 +31,44 @@ body {
     ;
 }
 
+.pixel.active {
+    background-color: rgb(60, 58, 58);
+    outline : 4px solid rgb(0, 0, 0);
+}
+
+
+.configuration{
+    background-color: #3148ad;
+    gap: 1px;
+    display: flex;
+    justify-content: center;
+    height: 20%;
+    align-items: center;
+    margin-bottom: 10rem;
+}
+
+.sizeGrid{
+    color: #88a7cf;
+    border: solid 1px;
+    border-radius: 5px 0px 0px 5px;
+    padding: 24px 16px;
+    border: none;  
+    font-size: 14px;
+}    
+
+.sizePixels{
+    color: #88a7cf;
+    padding: 24px 16px;
+    border: none;  
+    font-size: 14px;
+}
+
+.btnSubmit{
+    background-color: #9b68e4;
+    color: white;
+    border-radius: 0px 5px 5px 0px;
+    cursor: pointer;
+    padding: 24px 16px;
+    border: none;  
+    font-size: 14px;
+}

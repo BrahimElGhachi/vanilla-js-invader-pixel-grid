@@ -23,13 +23,15 @@ for (let i = 0; i < 64; i++) {
 
 const formulaireElt = document.querySelector(".configuration");
 const sizeGridInput = document.getElementById("sizeGrid");
+const sizePixelsInput = document.getElementById("sizePixels");
 
 
 function handleClickbtnSubmit(event) {
     event.preventDefault()
 
     const gridValue = parseInt(sizeGridInput.value)
-    invader.innerHTML ="";
+    const pixelSize = parseInt(sizePixelsInput.value);
+    invader.innerHTML = "";
 
     invader.style.display = "grid";
     invader.style.gridTemplateColumns = `repeat(${gridValue}, 1fr)`;
@@ -39,6 +41,11 @@ function handleClickbtnSubmit(event) {
     for (let i = 0; i < gridValue * gridValue; i++) {
         const pixel = document.createElement("div");
         pixel.classList.add("pixel");
+
+        
+        pixel.style.width = `${pixelSize}px`;
+        pixel.style.height = `${pixelSize}px`;
+
         pixel.addEventListener("click", handleCLick);
         invader.append(pixel)
 
