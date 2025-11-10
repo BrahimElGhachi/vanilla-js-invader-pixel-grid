@@ -5,21 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <title>Invader</title>
-  <link rel="stylesheet" href="../css/style.css">
-</head>
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
 
+</head>
 <body>
   <form class="configuration">
-      <input type="number" id="sizeGrid" placeholder="Taille de la grille" class="sizeGrid">
-      <input type="number" id="sizePixels" placeholder="Taille des pixels" class="sizePixels">
-      <button class="btnSubmit">Valider</button>
+    <input type="text" placeholder="Taille de la grille" id="nbCellsByLine">
+    <input type="text" placeholder="Taille des pixels" id="cellSizeInPixels">
+    <button type="submit" id="configSubmit">Valider</button>
   </form>
-
-
   <div id="invader">
-
   </div>
-  <script src="../js/app.js"></script>
-
-</div>
+  <div id="palette">
+    <!-- on peut dans le HTML ajouter des attribut speciaux qui commencent par data- pour stocker des infos à destination du JS, comme ça en JS quand on recuperera le div cliqué on pourra recuperer son data-color et avoir le nom de la couleur -->
+    <div class="color color--grey" data-color="grey"></div>
+    <div class="color color--black" data-color="black"></div>
+    <div class="color color--yellow color--selected" data-color="yellow"></div>
+    <div class="color color--green" data-color="green"></div>
+  </div>
+</body>
 </html>

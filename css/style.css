@@ -1,74 +1,90 @@
-
-#invader{
-    display: grid;
-    grid-template-columns: repeat(8, 1fr); 
-    grid-template-rows: repeat(8, 1fr);  
-    gap: 0.5rem; 
-    background-color: #f0f0f0;
-    width: 400px;  
-    height: 400px;
-
-    margin : 0 auto;
-    border: 1px solid #808E9B;
-    
-}
-
 body {
-    height : 100vh;
-    background-color: #6459CD;
-    margin: 0;
-}
-    
-
-
-.pixel{
-
-    background-color: #D2DAE2;
-    outline: 5px solid #808E9B;
+    background-color: rgb(160, 160, 250);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .configuration {
+    background-color: rgb(90, 90, 216);
+    height: 20vh;
+  
+    /* display flex pour afficher les enfants du form en flex : les 2 inputs et le bouton */
+    display: flex;
     align-items: center;
     justify-content: center;
-    display: flex;
-    ;
-}
-
-.pixel.active {
-    background-color: rgb(60, 58, 58);
-    outline : 4px solid rgb(0, 0, 0);
-}
-
-
-.configuration{
-    background-color: #3148ad;
     gap: 1px;
-    display: flex;
+  }
+  
+  #invader {
+    min-height: 80vh;
+    padding-top: 2rem;
+  
+    /* display grid pour afficher en grid les enfants du div invader : les cellules */
+    display: grid;
+    grid-template-columns: repeat(8, 20px);
+    grid-template-rows: repeat(8, 20px);
     justify-content: center;
-    height: 20%;
+  }
+  
+  .cell {
+    background-color: rgb(200, 200, 200);
+    border: 1px solid white;
+  }
+  
+  .cell--black {
+    background-color: black;
+  }
+  
+  input, button {
+    padding: 0.7rem;
+    border: none;
+    font-size: 0.9rem;
+  }
+  
+  #nbCellsByLine {
+    border-radius: 0.5rem 0 0 0.5rem;
+  }
+  
+  #configSubmit {
+    border-radius: 0 0.5rem 0.5rem 0;
+    background-color: rgb(153, 69, 232);
+  }
+  
+  #palette {
+    background-color: rgba(90, 90, 216, 0.8);
+    padding: 1rem;
+    display: flex;
     align-items: center;
-    margin-bottom: 10rem;
-}
-
-.sizeGrid{
-    color: #88a7cf;
-    border: solid 1px;
-    border-radius: 5px 0px 0px 5px;
-    padding: 24px 16px;
-    border: none;  
-    font-size: 14px;
-}    
-
-.sizePixels{
-    color: #88a7cf;
-    padding: 24px 16px;
-    border: none;  
-    font-size: 14px;
-}
-
-.btnSubmit{
-    background-color: #9b68e4;
-    color: white;
-    border-radius: 0px 5px 5px 0px;
-    cursor: pointer;
-    padding: 24px 16px;
-    border: none;  
-    font-size: 14px;
-}
+    gap: 0.5rem;
+  
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+  
+  .color {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+  }
+  
+  .color--selected {
+    width: 40px;
+    height: 40px;
+    border: 3px solid black;
+  }
+  
+  .color--grey {
+    background-color: rgb(205, 205, 205);
+  }
+  
+  .color--black {
+    background-color: rgb(66, 66, 66);
+  }
+  
+  .color--yellow {
+    background-color: yellow;
+  }
+  
+  .color--green {
+    background-color: chartreuse;
+  }
